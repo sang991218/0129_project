@@ -16,7 +16,10 @@
       "Bash(curl:*)",
       "Bash(netstat:*)",
       "Bash(findstr:*)",
-      "Bash(git remote add:*)"
+      "Bash(git remote add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nImplement full-featured recipe app with AI chatbot\n\nMajor Features:\n- 4-card dashboard \\(Chatbot, Best Recipes, Today''s Recommendation, Statistics\\)\n- Recipe list with filtering \\(category, difficulty\\) and sorting\n- Recipe detail with ingredients, instructions, and metadata\n- Star rating and review system \\(1-5 stars\\)\n- Photo upload feature \\(\"I made this\" button\\)\n- AI improvement suggestions via OpenAI GPT\n- AI chatbot for recipe recommendations\n\nTechnical Stack:\n- Next.js 16 with App Router and Turbopack\n- React 19 with TypeScript\n- Supabase \\(PostgreSQL + Storage\\)\n- OpenAI GPT-3.5-turbo\n- React Query + Zustand for state management\n- Tailwind CSS with dark glassmorphism design\n- Shadcn UI components\n\nDatabase Schema:\n- Extended recipes table with metadata\n- recipe_ratings table for ratings and reviews\n- recipe_photos table for user cooking photos\n- recipe_stats materialized view for aggregated statistics\n- Sample data: 8 Korean recipes\n\nArchitecture:\n- Feature-Sliced Design \\(FSD\\)\n- API routes for CRUD operations\n- Supabase MCP integration\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)",
+      "Bash(git add:*)"
     ]
   },
   "enableAllProjectMcpServers": true,

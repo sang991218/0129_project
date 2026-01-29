@@ -1,10 +1,11 @@
 import { create } from 'zustand';
 
-interface Message {
+export interface Message {
   id: string;
   role: 'user' | 'assistant';
   content: string;
   timestamp: Date;
+  recipe?: any; // 파싱된 레시피 데이터 (있으면)
 }
 
 interface ChatStore {

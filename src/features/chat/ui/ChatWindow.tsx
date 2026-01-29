@@ -44,12 +44,13 @@ export function ChatWindow() {
 
       const data = await response.json();
 
-      // AI 응답 추가
+      // AI 응답 추가 (레시피 데이터 포함)
       addMessage({
         id: (Date.now() + 1).toString(),
         role: 'assistant',
         content: data.message,
         timestamp: new Date(),
+        recipe: data.recipe, // 파싱된 레시피 데이터
       });
     } catch (error) {
       toast({
@@ -67,12 +68,15 @@ export function ChatWindow() {
       {/* 헤더 */}
       <div className="bg-white/[0.03] backdrop-blur-xl border-b border-white/10 px-6 py-4">
         <h1 className="text-xl font-semibold text-white">🍳 레시피 챗봇</h1>
+        <p className="text-sm text-gray-400 mt-1">
+          레시피를 물어보고 마음에 들면 저장하세요!
+        </p>
       </div>
 
       {/* 메시지 영역 */}
       <div className="flex-1 overflow-y-auto px-6 py-8 space-y-6">
         {messages.map((message) => (
-          <MessageBubble key={message.id} {...message} />
+          <MessageBubble key={message.id} message={message} />
         ))}
 
         {isLoading && (

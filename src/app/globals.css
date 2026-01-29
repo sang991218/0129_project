@@ -81,6 +81,39 @@
 body {
   background-color: hsl(var(--background));
   color: hsl(var(--foreground));
+  font-weight: 500; /* 기본 글자 굵기 증가 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 글자 크기 및 굵기 강화 */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700; /* 제목 더 굵게 */
+  letter-spacing: -0.02em; /* 약간 좁혀서 선명하게 */
+}
+
+p {
+  font-weight: 500; /* 본문 글자 굵게 */
+  line-height: 1.7; /* 줄간격 증가 */
+}
+
+/* 버튼 텍스트 굵게 */
+button {
+  font-weight: 600;
+}
+
+/* 링크 텍스트 굵게 */
+a {
+  font-weight: 500;
+}
+
+/* 카드 내 텍스트 */
+.text-sm {
+  font-weight: 500;
+}
+
+.text-xs {
+  font-weight: 500;
 }
 
 /* 애니메이션 */
